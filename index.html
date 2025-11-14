@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sorting Algorithm Visualization</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Sorting Algorithm Visualization</h1>
+    <div class="controls">
+        <!-- Buttons for controls -->
+        <button onclick="generateArray()">Generate Array</button>
+        <button onclick="resetArray()">Reset</button>
+
+        <!-- Dropdown for algorithm selection -->
+        <select id="algorithmSelector">
+            <option value="bubbleSort">Bubble Sort</option>
+            <option value="insertionSort">Insertion Sort</option>
+            <option value="selectionSort">Selection Sort</option>
+            <option value="quickSort">Quick Sort</option>
+            <option value="mergeSort">Merge Sort</option>
+            <option value="heapSort">Heap Sort</option>
+        </select>
+
+        <!-- Speed control -->
+        <label for="speedControl">Speed:</label>
+        <input type="range" id="speedControl" min="10" max="1000" step="10" value="50">
+
+        <!-- Sort button -->
+        <button onclick="sortArray()">Sort</button>
+    </div>
+
+    <!-- Status display -->
+    <div id="status" class="status">Status: Ready</div>
+
+    <!-- Canvas for visualization -->
+    <canvas id="sortingCanvas"></canvas>
+
+    <!-- Script inclusion -->
+    <script src="script.js"></script>
+</body>
+</html>
